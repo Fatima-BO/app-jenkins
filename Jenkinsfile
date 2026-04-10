@@ -1,19 +1,19 @@
 pipeline {
 agent any
 stages {
-stage(Build) {
+stage('Build') {
 steps {
 bat mvn clean compile
 }
 }
-stage(Test) {
+stage('Test') {
 steps {
-bat mvn test
+bat 'mvn test'
 }
 }
-stage(Package) {
+stage('Package') {
 steps {
-bat mvn package
+bat 'mvn package'
 }
 }
 }
